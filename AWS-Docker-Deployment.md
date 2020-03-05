@@ -4,9 +4,39 @@ This project store data of users like their photos and comments in sqlite databa
 **Youtube URL** :
 
 **Docker**:
- To work with docker, we should install the docker locally. Then we should create a "dockerfile" in our project which contains all the command to build the project. Then we need to build the dockerfile using the docker build command
+ To work with docker, we should 
+install the docker locally. Then we should create a "dockerfile" in our project which contains all the command to build the project. Then we need to build the dockerfile using the docker build command
 "docker build -t photosite Photosite". This will create a docker image which will be deployed in aws instance.
 Run the docker image and check whether application is working properly.
+
+**Deploy in aws cloud**
+Create a instance of server in aws:
+1) Choose an Amazon Machine Image where you want to deploy
+2) Choose an Instance Type
+3) Configure Instance Details
+4) Add Storage size we need
+5) Add key value pair
+6) Select the security needed for the server
+
+Download the .pem file while we use to connect to aws from local.
+Once the instance instance is up and running, connect it with local using ssh.
+Use this command to connect to aws from local
+"ssh -i "Downloads/WebSystems.pem" ec2-user@ec2-52-91-191-77.compute-1.amazonaws.com"
+
+Then, Do docker login
+
+Pull the image from  docker hub
+"docker pull abinayaramachandran/photosite_r2:1"
+
+Run docker image using the command
+"sudo docker run -p 3000:3000 abinayaramachandran/photosite_r2:1"
+
+
+Now Photosite is up and running in aws cloud:
+
+**Special Questions:**
+ 1) what happens when an instance stops running?
+ 2) what happens when you reboot an instance and what can you do?
 
 
 
