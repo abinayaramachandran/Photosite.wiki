@@ -1,7 +1,7 @@
 **Photosite **
 This project store data of users like their photos and comments in sqlite database and use ruby on rails to build a aproject which is used to retrive data from database and show in webpage. It will display the list of users. If we clik on any user, it will display all the photos related to the users and comments made to that photo.
 
-**Youtube URL** : [https://youtu.be/O1aDxcDozCo](https://youtu.be/O1aDxcDozCo)
+**Youtube URL** : [https://youtu.be/O1aDxcDozCo](https://youtu.be/nlDlKQxCvM4)
 
 **Docker**:
  To work with docker, we should 
