@@ -12,17 +12,23 @@ Run the docker image and check whether application is working properly.
 **Deploy in aws cloud**
 Create a instance of server in aws:
 1) Choose an Amazon Machine Image where you want to deploy
+![](https://github.com/abinayaramachandran/Photosite/blob/master/aws1.png)
 2) Choose an Instance Type
+![](https://github.com/abinayaramachandran/Photosite/blob/master/aws2.png)
 3) Configure Instance Details
+![](https://github.com/abinayaramachandran/Photosite/blob/master/aws3.png)
 4) Add Storage size we need
+![](https://github.com/abinayaramachandran/Photosite/blob/master/aws4.png)
 5) Add key value pair
+![](https://github.com/abinayaramachandran/Photosite/blob/master/aws5.png)
 6) Select the security needed for the server
+![](https://github.com/abinayaramachandran/Photosite/blob/master/aws6.png)
 
 Download the .pem file while we use to connect to aws from local.
 Once the instance instance is up and running, connect it with local using ssh.
 Use this command to connect to aws from local
 "ssh -i "Downloads/WebSystems.pem" ec2-user@ec2-52-91-191-77.compute-1.amazonaws.com"
-
+![](https://github.com/abinayaramachandran/Photosite/blob/master/docker1.png)
 Then, Do docker login
 
 Pull the image from  docker hub
