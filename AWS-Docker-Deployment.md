@@ -44,8 +44,8 @@ Run docker image using the command
 ![](https://github.com/abinayaramachandran/Photosite/blob/master/local-aws5.png)
 
 Now Photosite is up and running in aws cloud:
-![](https://github.com/abinayaramachandran/Photosite/blob/master/app1.png)
-![](https://github.com/abinayaramachandran/Photosite/blob/master/app2.png)
+![](https://github.com/abinayaramachandran/Photosite/blob/master/app-aws1.png)
+![](https://github.com/abinayaramachandran/Photosite/blob/master/app-aws2.png)
 
 
 **Special Questions:**
